@@ -15,4 +15,10 @@ grfemulator = "grfemulator"
 [tool.setuptools.package-data]
 grfemulator = [
     "core/grammars/*.lark",
+    "core/resources/*",
+    "gui/schemes/*/*",
+    "gui/schemes/*/*/images/*"
 ]
+
+[project.gui-scripts]
+grfemulator = "grfemulator.gui:run_gui"
